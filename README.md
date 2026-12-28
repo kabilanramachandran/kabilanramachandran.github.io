@@ -1,32 +1,31 @@
-# Hi, I'm Kabilan Ramachandran
+# Kabilan Ramachandran | Finance, AI & Digital Solutions
 
-MSc Business Analysis Graduate with a background in International Business and Finance.
+![Consultant portfolio cover](outputs/dashboard.png)
 
-## Skills
+> Consultant portfolio for freelance/consulting clients — FP&A, Power BI, automation, and AI finance solutions.
+> **Live site:** https://kabilanramachandran.github.io/
 
-* SQL
-* Power BI
-* Python
-* Excel
-* Tableau
-* Data Analytics
-* Business Analysis
+## Positioning
+| Area | Detail |
+|---|---|
+| Experience | 7+ years finance & analytics (UAE + Sri Lanka) |
+| Services | 18 services/packages with estimator |
+| Markets | UAE · UK · USA · Australia · Canada · Singapore |
+| Education | MSc Business Analysis (UK) · CIMA in progress (Management Case Study level) |
+| Engagement | Single point of contact with specialist team support |
 
-## Featured Projects
+## What this repo contains
+- `index.html` and supporting pages/images — the live consultant portfolio site served by GitHub Pages
+- `outputs/dashboard.png` — cover visual summarising the portfolio (this README only; site files unchanged)
+- Project proof lives across the GitHub project library linked from the site
 
-* SQL COVID Data Exploration
-* Nashville Housing Data Cleaning
-* Gold Price Prediction
-* Business Intelligence Dashboards
+## Services
+FP&A and financial modelling · Power BI / Tableau dashboards · Excel, SQL & Python automation · AI-assisted finance workflows · websites and digital systems for finance teams.
 
-## Connect With Me
+## Work with me
 
-LinkedIn:
-https://www.linkedin.com/in/kabilan-ramachandran
+I help finance teams and founders with FP&A, dashboards, and automation — the same approach shown in this project, applied to your data.
 
-Portfolio Website:
-https://kabilanramachandran.github.io
+**Portfolio & services:** https://kabilanramachandran.github.io/
 
-GitHub:
-https://github.com/kabilanramachandran
-
+*Kabilan Ramachandran — Finance, AI & Digital Solutions · MSc Business Analysis · CIMA in progress (Management Case Study level)*
