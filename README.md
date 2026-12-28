@@ -1,5 +1,7 @@
 # Kabilan Ramachandran | Finance, AI & Digital Solutions
 
+> Model output first; validation and limits below.
+
 ![Consultant portfolio cover](outputs/dashboard.png)
 
 > Consultant portfolio for freelance/consulting clients — FP&A, Power BI, automation, and AI finance solutions.
